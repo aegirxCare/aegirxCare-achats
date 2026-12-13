@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: aegirxCare-achats
+
+server:
+  port: ${PORT:8080}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+springdoc:
+  api-docs:
+    path: /api/achats/v3/api-docs
+  swagger-ui:
+    path: /api/achats/swagger-ui.html
